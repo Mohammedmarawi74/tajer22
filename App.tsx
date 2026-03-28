@@ -439,8 +439,8 @@ const App: React.FC = () => {
 
           {/* Footer Area */}
           <div className="slide-footer">
-            <div className="slide-footer-text slide-footer-text--right">منصة التاجر الرقمية</div>
-            <div className="slide-footer-text slide-footer-text--left">al-tajer.com</div>
+            <div className="slide-footer-text slide-footer-text--right">منصة التاجر</div>
+            <div className="slide-footer-text slide-footer-text--left">dtajer.com</div>
           </div>
         </div>
 

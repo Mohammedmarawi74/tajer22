@@ -44,6 +44,13 @@
   box-sizing: border-box;
 }
 
+/* --- Sharp Corner Enforcement for Images --- */
+.slide-logo,
+.logo-preset-image,
+.logo-preview {
+  border-radius: 0;
+}
+
 body {
   font-family: var(--font-tajawal);
   direction: rtl;
@@ -712,7 +719,7 @@ body {
   height: 1080px;
   transform: scale(0.55);
   transform-origin: center center;
-  border-radius: var(--radius-xl);
+  border-radius: 0;
 }
 
 /* --- Background Decorations --- */
@@ -1007,11 +1014,12 @@ body {
 }
 
 .slide-footer-text {
-  font-family: var(--font-tajawal);
-  font-size: 0.8125rem;
-  font-weight: 700;
+  font-family: var(--font-cairo);
+  font-size: 1.25rem;
+  font-weight: 900;
   letter-spacing: 0.05em;
-  color: rgba(75, 85, 99, 0.9);
+  color: var(--color-electric-blue);
+  text-shadow: 0 2px 8px rgba(37, 99, 235, 0.2);
 }
 
 .slide-footer-text--right {
@@ -1022,6 +1030,10 @@ body {
   text-align: left;
   direction: ltr;
   font-family: var(--font-almarai);
+  background: linear-gradient(135deg, var(--color-electric-blue) 0%, #3B82F6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 /* --- Slider Controls --- */
